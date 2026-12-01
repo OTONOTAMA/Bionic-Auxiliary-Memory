@@ -7,3 +7,5 @@ dist/** -text
 /LICENSE text eol=lf
 /RELEASE_NOTES.md text eol=lf
 tools/*.py text eol=lf
+
+portable-v1.1/** -text

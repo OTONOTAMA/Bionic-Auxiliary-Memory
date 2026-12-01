@@ -1,0 +1,243 @@
+{
+  "contract_version": 2,
+  "api_version": 1,
+  "codes": {
+    "OK": {
+      "status": "OK",
+      "exit": 0,
+      "layer": "core"
+    },
+    "NO_CHANGE": {
+      "status": "OK",
+      "exit": 0,
+      "layer": "core"
+    },
+    "REQUIRED_CONTEXT_PENDING": {
+      "status": "INCOMPLETE",
+      "exit": 0,
+      "layer": "core"
+    },
+    "MIGRATION_REVIEW_PENDING": {
+      "status": "INCOMPLETE",
+      "exit": 0,
+      "layer": "core"
+    },
+    "INPUT_TOO_LARGE": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "RECORD_TOO_LARGE": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "METADATA_TOO_LARGE": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "INVALID_RECORD": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "INVALID_QUERY": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "INVALID_CURSOR": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "QUERY_TOO_LARGE": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "BUDGET_TOO_SMALL": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "UNSUPPORTED_FILTER": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "PATCH_NOT_UNIQUE": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "LEGACY_FILE_TOO_LARGE": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "INVALID_REQUEST": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "INVALID_PARAMS": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "NOT_FOUND": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "core"
+    },
+    "ADAPTER_INPUT_INVALID": {
+      "status": "ERROR",
+      "exit": 1,
+      "layer": "adapter"
+    },
+    "NOT_INITIALIZED": {
+      "status": "ERROR",
+      "exit": 2,
+      "layer": "core"
+    },
+    "BINDING_MISSING": {
+      "status": "ERROR",
+      "exit": 2,
+      "layer": "core"
+    },
+    "SCOPE_MISMATCH": {
+      "status": "ERROR",
+      "exit": 2,
+      "layer": "core"
+    },
+    "ALREADY_BOUND": {
+      "status": "ERROR",
+      "exit": 2,
+      "layer": "core"
+    },
+    "LOCAL_ROOT_REQUIRED": {
+      "status": "ERROR",
+      "exit": 2,
+      "layer": "core"
+    },
+    "SYNC_ROOT_REJECTED": {
+      "status": "ERROR",
+      "exit": 2,
+      "layer": "core"
+    },
+    "REVISION_CONFLICT": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "REQUEST_ID_REUSED": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "STORE_BUSY": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "CONFIG_BUSY": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "BINDING_CONFLICT": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "SOURCE_CHANGED": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "ORPHAN_STAGE": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "RECOVERY_REQUIRED": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "OUTCOME_UNCERTAIN": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "STALE_CURSOR": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "TIME_BUDGET_EXCEEDED": {
+      "status": "ERROR",
+      "exit": 3,
+      "layer": "core"
+    },
+    "INTEGRITY_FAILED": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "core"
+    },
+    "HEAD_INTEGRITY_FAILED": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "core"
+    },
+    "SCHEMA_UNSUPPORTED": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "core"
+    },
+    "READ_ONLY_OPEN_FAILED": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "core"
+    },
+    "RESPONSE_ENCODING_ERROR": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "core"
+    },
+    "IO_ERROR": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "core"
+    },
+    "RUNTIME_UNSUPPORTED": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "core"
+    },
+    "ADAPTER_RESPONSE_INVALID": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "adapter"
+    },
+    "ADAPTER_IO_ERROR": {
+      "status": "ERROR",
+      "exit": 4,
+      "layer": "adapter"
+    }
+  },
+  "fallback": {
+    "api_version": 1,
+    "op": null,
+    "status": "ERROR",
+    "code": "RESPONSE_ENCODING_ERROR",
+    "store_id": null,
+    "generation": null,
+    "data": null,
+    "warnings": [],
+    "next": null,
+    "response_bytes": 171
+  }
+}

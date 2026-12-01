@@ -1,0 +1,81 @@
+{
+  "files": [
+    {
+      "path": "build_release.py",
+      "sha256": "a4858fa8394890cbbafef7cf707dbe7f7e044071492f860c7186167e989db642",
+      "size": 2991
+    },
+    {
+      "path": "common/adapter_common.py",
+      "sha256": "0b84b34066971f77871e493077c7927b41b015b893cab5cc563bb89ffa9b62d9",
+      "size": 14860
+    },
+    {
+      "path": "common/bionic_adapter.py",
+      "sha256": "41bc8cfdb4062ee0d5d4c861b786ee27475149cd75d31daf0d67ba3bd6d05d9d",
+      "size": 289
+    },
+    {
+      "path": "common/code-status-exit-contract.json",
+      "sha256": "cd05f34a2f11ca7b034c6053f8ed433dd0f65a779b970afb5943ab6401d5d35c",
+      "size": 4932
+    },
+    {
+      "path": "common/codex_adapter.py",
+      "sha256": "8b2921cdb9a0c6b6b1c9df9d79184bfdb53fd3795ce60471ef82063883ef1d9b",
+      "size": 9348
+    },
+    {
+      "path": "common/memory_core.py",
+      "sha256": "1ce720c64ef4e69b7d882cdd007dfbce43d54d7dcf3a7aee4939aced2c9875dd",
+      "size": 95736
+    },
+    {
+      "path": "common/schema.sql",
+      "sha256": "dc1dd917ce1514eb279b4dcb7240f58b8d0027ff79e967bf6499bccb81bc3bbe",
+      "size": 4634
+    },
+    {
+      "path": "common/test_adapter_recovery.py",
+      "sha256": "88807ccfe45ff9e0525bae44bdd442d91217fd5d83593a9ec43b9ce0c0c3c1a9",
+      "size": 10283
+    },
+    {
+      "path": "common/test_core.py",
+      "sha256": "258e2c85499f498ddbf8603f159361705e69f8722ab3242f08f768b114ed9e02",
+      "size": 81463
+    },
+    {
+      "path": "common/test_v11_placement.py",
+      "sha256": "5bac6450f0089c0ea43135555081610bd894bf0590f0b3483957bba14881e7d3",
+      "size": 9961
+    },
+    {
+      "path": "config/driver.example.json",
+      "sha256": "12a6b1ae38756086dbfd76b2c426a72c4a48698c0f28d6b6641634904fcd9d90",
+      "size": 58
+    },
+    {
+      "path": "driver/auxmem_driver.py",
+      "sha256": "4f1ed95663eef55debd96eb478140f8fc33c41e6c49d98b0d0b9a9260674cea3",
+      "size": 6684
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+      "size": 1056
+    },
+    {
+      "path": "README.md",
+      "sha256": "963e2e1c4d31b01a80fccfe74fd19524af19971f5656fc7f24a62e26e3a0ebf5",
+      "size": 2715
+    },
+    {
+      "path": "skill/SKILL.md",
+      "sha256": "49e8911b5d6a9f779720c8c89dfdda0d050e1ef816c2a08d8c6c858a11a1c90b",
+      "size": 7089
+    }
+  ],
+  "runtime": "1.1-codex-r2",
+  "version": "1.1.0"
+}
